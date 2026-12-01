@@ -428,7 +428,7 @@ static unsigned int compute_entropy_pm(const unsigned int *bins,
 }
 
 /* ------------------------------------------------------------------------- */
-/* Non-Deterministic Facts & Deterministic Mamdani Inference                 */
+/* Non-Deterministic Mamdani Inference Facts 				                 */
 /* ------------------------------------------------------------------------- */
 
 static void sample_facts(zevo_nondet_fact_t *out) {
@@ -485,7 +485,7 @@ static void fuzzify_pm(unsigned int x, zevo_fuzzy_set_t *out) {
 	}
 }
 
-/* Deterministic Mamdani rules:
+/* Deterministic Shannon rules:
  * - R1: LOW act & LOW ent  -> 200
  * - R2: MED act | MED ent  -> 550
  * - R3: HIGH act & LOW ent -> 850
