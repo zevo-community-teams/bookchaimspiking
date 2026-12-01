@@ -1,8 +1,9 @@
 /* src/kmain.c - Freestanding C90 x86-64 kernel entry for El Torito
  * no-emulation live CD-ROM & bare-metal boot with AVX/AVX-2 support
  * (no AVX-512 required), integer fixed-point Shannon entropy, Mamdani
- * fuzzy inference over non-deterministic input facts, fixed-point SNN
- * spiking + STDP + Hebbian learning over [8][256] synaptic edge weights,
+ * fuzzy inference over non-deterministic input facts, and deterministic rules and deterministic output results,
+ * fixed-point SNN * spiking + STDP + Hebbian learning over,
+ * [8][256] synaptic edge weights based on synaptic nodes and synaptic edges,
  * per-neuron raster & [8][256] row-sum diagnostics, regime-tuned
  * plasticity, deterministic FSM, and anti-thrashing (anti-tramping) guard.
  */
